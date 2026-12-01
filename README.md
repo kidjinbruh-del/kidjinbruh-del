@@ -35,15 +35,6 @@
 | [twitch-aggregator](https://github.com/kidjinbruh-del/twitch-aggregator) | Архив чата, анализ аудитории и обнаружение ферм просмотров Twitch. |
 | [plan-local](https://github.com/kidjinbruh-del/plan-local) | Локальный инструмент планирования. |
 
-## Веб и страницы
-
-| Проект | Описание |
-|---|---|
-| [proff-tech-site](https://github.com/kidjinbruh-del/proff-tech-site) | Опубликованный лендинг PROFF.tech (github.io). |
-| [prom-pfth-site](https://github.com/kidjinbruh-del/prom-pfth-site) | Сайт «ПРОФТЕХ». |
-| [meow-meow-site](https://github.com/kidjinbruh-del/meow-meow-site) | Лендинг приложения «meow meow записи». |
-| [html1](https://github.com/kidjinbruh-del/html1) | Небольшой HTML-проект. |
-
 ## Игры и эксперименты
 
 | Проект | Описание |
